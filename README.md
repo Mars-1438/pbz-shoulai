@@ -1,5 +1,3 @@
-<!-- 发布前：把 dist/影之刃零-寿来mod-v1.0.0.zip 上传到 GitHub Releases，并检查下方下载链接。 -->
-
 # 影之刃零 · 寿来 MOD
 
 **Phantom Blade Zero — Shoulai Mod**
@@ -83,7 +81,7 @@ MOD **不替换原版处决**，原版处决和传送点解锁照常；也不修
 
 ### 安装步骤
 
-1. 从 [Releases](https://github.com/Mars-1438/pbz-shoulai/releases) 下载最新发布包（约 226 MB）。
+1. 从 [Releases](https://github.com/Mars-1438/pbz-shoulai/releases/tag/v1.0.0) 下载 `pbz-shoulai-v1.0.0.zip`（约 226 MB）。
 2. 解压到任意位置，**不要在压缩包里直接运行**。
 3. 完全退出游戏，确认任务管理器里没有 `PBZ` / `8za_v2` 进程。
 4. 双击 `安装_Install.bat`。
