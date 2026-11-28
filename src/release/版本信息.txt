@@ -1,0 +1,22 @@
+影之刃零 · 寿来 MOD
+版本：v__VERSION__
+构建日期：__DATE__
+
+主脚本 main.js：__MAIN_SIZE__ 字节
+MD5：__MAIN_MD5__
+SHA256：__MAIN_SHA256__
+
+内容：
+- 动作段 10 段（短 / 中 / 长三档，可设位移）
+- 玩家台词 20 句、开场旁白 9 段字幕
+- 敌人声线 __PACKS__ 套（含专属 Boss 回声）
+- 水墨设置面板（键盘 / 手柄，Esc / B 返回）
+- 寿数回退至 66 天（二次确认）
+- UE4SS 语音守护 + 只读原生桥
+
+前置：
+- PBZModLoader（PuerTS）：<游戏目录>\ProjectPBZ\PBZModLoader
+- UE4SS：<游戏目录>\platform\steam\ue4ss（含 platform\steam\dwmapi.dll）
+
+作者：B 站 @登陆舱
+本 MOD 免费分享，仅供学习交流使用，请勿售卖。

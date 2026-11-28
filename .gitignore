@@ -1,0 +1,19 @@
+# Build output and local-only material
+/dist/
+/backup/
+/backups/
+/catalog/
+/clips/
+/evidence/
+/probe/
+/reference/
+/src/out/main.js
+/src/tools/src/
+/src/tools/voice/
+/mod/pbz-shoulai/voice/
+*.log
+harness-run.err
+harness-err.txt
+
+# The release zip is distributed through GitHub Releases, not git.
+*.zip
