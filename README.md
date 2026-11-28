@@ -2,7 +2,14 @@
 
 **Phantom Blade Zero — Shoulai Mod**
 
-> 把「里武林邪术 · 借寿之术」搬进《影之刃零》：12 段借寿之舞、敌人共舞、专属语音与水墨设置面板。
+> 虚空大人从里武林找到了奇怪的东西，据说是借寿之术？
+
+魂大人用了都说好！！
+
+寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！🖐️️😡🤚寿来！
+
+<img width="1920" height="1280" alt="修复图片模糊错误字体 (2)" src="https://github.com/user-attachments/assets/cc1878cc-10ed-4f30-bb50-f37de8d9ae91" />
+
 
 `Windows` · `UE 5.7.4` · `v1.0.0` · `单机 MOD`
 
@@ -11,6 +18,8 @@
 ---
 
 ## 这个 MOD 是什么
+
+前置：PBZModLoader（PuerTS）,UE4SS
 
 这是一个基于 **PuerTS + UE4SS** 的《影之刃零》玩法 MOD。
 
@@ -176,3 +185,11 @@ docs/               技术总览、迁移维护、游戏与动捕侧文档
 **作者**：B 站 @登陆舱
 
 感谢 PuerTS、UE4SS、PBZModLoader 以及动作/动捕工具链的作者。
+感谢﻿@十一君Jun﻿ https://space.bilibili.com/470166715 ，的语音整合包
+本地语音工作台git地址：https://github.com/Mars-1438/indextts2-longform-workbench
+
+IndexTTS2.0超级优化版git地址：https://github.com/lfandrh/indextts2-studio
+
+感谢﻿@小二今天吃啥啊﻿ https://space.bilibili.com/437528440 ，的动捕软件
+项目地址：https://github.com/xiaoerofficial021-collab/FlowHMR-Windows
+FlowHMR：https://github.com/flowhmr/flowhmr
